@@ -1,5 +1,5 @@
 # facturacion-masiva
-Syistema de facturación masiva con Spring Boot, MySQL y API REST
+Syistema de facturación masiva y ventas integrando clientes, productos y cuentas  por cobrar
 
 ## Tecnologías utilizadas
 -Java 21
